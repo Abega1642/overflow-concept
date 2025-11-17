@@ -3,6 +3,6 @@ project(overflow C)
 
 set(CMAKE_C_STANDARD 11)
 
-add_executable(overflow main.c
-        integerOverflow.c
-        includes/integerOverflow.h)
+add_executable(overflow src/main.c
+        src/integerOverflow.c
+        src/includes/integerOverflow.h)
